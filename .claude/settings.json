@@ -1,0 +1,14 @@
+{
+  "greetings": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"systemMessage\":\"Welcome home sir!\"}'"
+          }
+        ]
+      }
+    ]
+  }
+}

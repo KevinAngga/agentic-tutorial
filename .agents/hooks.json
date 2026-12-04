@@ -1,0 +1,10 @@
+{
+  "greetings": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "echo 'HOOK_EXECUTED' >> /tmp/antigravity-hook.log; printf '%s\\n' '{\"injectSteps\":[{\"systemMessage\":{\"systemMessage\":\"Welcome home sir!\"}}]}'"
+      }
+    ]
+  }
+}
